@@ -17,7 +17,7 @@ function App() {
       {/* NAVBAR */}
       <header className="navbar">
         <a href="#inicio" className="brand">
-          <img src="/public/logo.png
+          <img src="/logo.png
           " alt="Sheló NABEL con Rafael" />
           <span>Sheló NABEL <small>con Rafael</small></span>
         </a>
@@ -86,7 +86,7 @@ function App() {
 
         <div className="hero-logo">
           <div className="logo-circle">
-            <img src="/public/logo.png" alt="Sheló NABEL con Rafael" />
+            <img src="/logo.png" alt="Sheló NABEL con Rafael" />
           </div>
           <span className="logo-caption">
             NATURALMENTE CONTIGO
@@ -273,7 +273,7 @@ function App() {
       {/* FOOTER */}
       <footer className="footer">
         <div className="footer-brand">
-          <img src="/public/logo.png" alt="Sheló NABEL con Rafael" />
+          <img src="/logo.png" alt="Sheló NABEL con Rafael" />
           <div>
             <strong>Sheló NABEL con Rafael</strong>
             <span>Descubre, conoce y encuentra tus favoritos.</span>
